@@ -1,4 +1,4 @@
-Welcome to the HotelTechSupportInformation wiki!
+Welcome to the HotelTechSupportInformation wiki outlining the escalation matrix and the people who you can talk to should something go wrong.
 
 ## Escalation matrix
 
