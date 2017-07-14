@@ -2,21 +2,21 @@ Welcome to the HotelTechSupportInformation wiki outlining the escalation matrix 
 
 ## Escalation matrix
 
-### Scrunch and PBT related issues
+#### Scrunch and PBT related issues
 
 | | |
 | -----| ----|
 | Tier 1 support | Devesh / Ram Kishore |
 | Tier 2 support | Aravind |
 
-### GAE related issues
+#### GAE related issues
 
 | | |
 | -----| ----|
 | Tier 1 support | Ghanshyam / Zakir |
 | Tier 2 support | Aravind |
 
-### Contact information
+## Contact information
 
 | Name | Phone Number | Email Address | Why should I talk to this person | 
 | ------------- | ------------- | ------------- |  ------------- |
